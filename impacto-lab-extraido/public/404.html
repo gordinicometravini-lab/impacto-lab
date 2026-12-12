@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.svg" sizes="180x180" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 - Página no encontrada | IMPACTO LAB Córdoba</title>
+    <meta name="robots" content="noindex" />
+    <meta
+      name="description"
+      content="La página que buscás no existe o fue movida. Volvé al inicio de IMPACTO LAB en Córdoba Capital y continuá entrenando."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #09090b;
+        --bg-subtle: #18181b;
+        --fg: #f4f4f5;
+        --muted: #71717a;
+        --accent: #dc2626;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: "Inter", system-ui, -apple-system, sans-serif;
+        background-color: var(--bg);
+        color: var(--fg);
+        line-height: 1.6;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 1rem;
+        text-align: center;
+      }
+      .logo-box {
+        width: 80px;
+        height: 80px;
+        border: 2px solid var(--accent);
+        background: var(--bg-subtle);
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1.5rem auto;
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        font-weight: bold;
+        color: var(--accent);
+      }
+      h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(3rem, 8vw, 6rem);
+        font-weight: bold;
+        color: var(--accent);
+        margin-bottom: 0.5rem;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(1.5rem, 4vw, 2.25rem);
+        font-weight: bold;
+        margin-bottom: 1rem;
+      }
+      p {
+        font-size: 1.125rem;
+        color: var(--muted);
+        max-width: 500px;
+        margin-bottom: 2rem;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0.75rem 2rem;
+        background-color: var(--accent);
+        color: white;
+        font-weight: 600;
+        border-radius: 9999px;
+        text-decoration: none;
+        transition: opacity 0.2s;
+        box-shadow: 0 10px 25px -5px rgba(220, 38, 38, 0.3);
+        margin-bottom: 2rem;
+      }
+      .btn:hover {
+        opacity: 0.9;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        justify-content: center;
+        font-size: 1rem;
+        color: var(--muted);
+      }
+      .links a {
+        color: var(--fg);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        transition: color 0.2s;
+        padding: 0.5rem;
+      }
+      .links a:hover {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="logo-box">IL</div>
+      <h1>404</h1>
+      <h2>Esta ruta quedó fuera de combate</h2>
+      <p>La página que buscás no existe o fue movida. Volvé al inicio o explorá nuestras secciones principales de boxeo y fuerza en Córdoba.</p>
+
+      <a href="/" class="btn">Volver al Inicio</a>
+
+      <nav class="links" aria-label="Secciones principales">
+        <a href="/#programas">Programas</a>
+        <a href="/#sedes">Sedes</a>
+        <a href="/#horarios">Horarios</a>
+        <a href="/#planes">Planes</a>
+        <a href="https://wa.me/5493512345678" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </nav>
+    </main>
+  </body>
+</html>

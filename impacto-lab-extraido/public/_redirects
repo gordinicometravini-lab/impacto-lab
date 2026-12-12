@@ -1,0 +1,8 @@
+# IMPACTO LAB — Single Page Application con navegación por anclas (#inicio, #metodo, etc.)
+#
+# No usamos "/* /index.html 200" porque eso crearía soft 404s (todo devolvería 200).
+# Netlify sirve automáticamente public/404.html con estatus HTTP 404 real para
+# cualquier ruta inexistente (ej. /asdf, /ruta-inexistente).
+#
+# Las rutas con ancla (ej. https://sitio.com/#programas) se resuelven
+# completamente en el cliente y nunca llegan al servidor.

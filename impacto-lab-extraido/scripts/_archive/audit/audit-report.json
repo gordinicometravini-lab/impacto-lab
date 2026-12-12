@@ -1,0 +1,91 @@
+{
+  "project": "IMPACTO LAB - Club de Boxeo, Fuerza & Acondicionamiento",
+  "description": "Single-page React + Vite + Tailwind CSS website following Breakline Training Club design system",
+  "totalFilesAnalyzed": 7,
+  "buildTool": "Vite 8.4.0 with Tailwind CSS 4.3.5",
+  "findings": {
+    "critical": [],
+    "warnings": [],
+    "notes": []
+  },
+  "viewportChecks": {
+    "desktop": {
+      "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+      "bgColor": "#09090b",
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "htmlSnapshot": "<!....>"
+    },
+    "tablet": {
+      "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+      "bgColor": "#09090b",
+      "horizontalOverflow": false,
+      "scrollWidth": 820,
+      "clientWidth": 820,
+      "htmlSnapshot": "<!....>"
+    },
+    "mobile": {
+      "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+      "bgColor": "#09090b",
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "htmlSnapshot": "<!....>"
+    }
+  },
+  "designSystemCompliance": {
+    "colorPalette": {
+      "background": "#09090b",
+      "surface": "#18181b",
+      "onBackground": "#ffffff",
+      "muted": "#a0a0a0",
+      "accent": "#dc2626",
+      "accentMatch": true
+    },
+    "typography": {
+      "fontFamily": "Playfair Display, serif",
+      "headingScale": "4xl → 7xl responsive",
+      "bodyText": "text-base → text-lg md:text-xl lg:text-xl"
+    },
+    "spacingAndLayout": {
+      "navbarFixed": true,
+      "sectionScrollMargin": "6rem",
+      "maxWidth": "max-w-7xl mx-auto",
+      "gridGutters": "gap-8 md:grid-cols-3 lg:grid-cols-4"
+    },
+    "prohibitedElements": {
+      "threejs": false,
+      "canvas3d": false,
+      "windowScrollTo": false
+    }
+  },
+  "sectionsVerified": [
+    "#inicio - Hero with value proposition and CTA",
+    "#metodo - 3 pillars: Fuerza + Boxeo, Coaching Real, 2 Sedes",
+    "#programas - Boxeo Técnico, Fuerza & Acondicionamiento, Open Gym",
+    "#sedes - Interactive selector with filter capability",
+    "#horarios - Weekly schedule grid",
+    "#planes - Subscription plans (Monthly, Trimestral, Anual)"
+  ],
+  "accessibility": {
+    "screenReaderLabels": "Present in TempoScrollBanner and SedesShiftPoster",
+    "colorContrast": "Sufficient (dark background with white/light text)",
+    "keyboardNavigation": "Full keyboard navigation via anchor links",
+    "ariaLabels": "Present on floating WhatsApp button, navigation toggles"
+  },
+  "performance": {
+    "images": "WebP format with fallback, fetchPriority/high usage",
+    "lazyLoading": "Not explicitly used but images have loading=eager where appropriate",
+    "animationFrames": "Respect prefers-reduced-motion in TempoScrollBanner, EchoAnimation, PulseDisciplines, SedesShiftPoster"
+  },
+  "tailwindConfig": {
+    "version": "Tailwind CSS v4",
+    "notes": "Using @tailwindcss/vite plugin. No tailwind.config.js present - relying on CSS vars defined in src/App.css"
+  },
+  "contactInformation": {
+    "whatsappNumber": "5493512345678",
+    "whatsappMessage": "¡Hola! Quiero reservar mi clase de prueba en IMPACTO LAB.",
+    "email": "hola@tudominio.com"
+  }
+}

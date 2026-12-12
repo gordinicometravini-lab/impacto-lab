@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Favicon principal 32x32 para navegador pestaña -->
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="28" height="28" rx="4" stroke="#dc2626" stroke-width="2" fill="#09090b"/>
+  <text x="50%" y="50%" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle" dy="0.3em">IL</text>
+</svg>

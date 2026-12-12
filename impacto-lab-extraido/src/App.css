@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+	--font-sans:
+		"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		sans-serif;
+	--font-display:
+		"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		sans-serif;
+	--font-playfair:
+		"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		sans-serif;
+	--color-bg: #09090b;
+	--color-bg-subtle: #18181b;
+	--color-fg: #ffffff;
+	--color-muted: #a1a1aa;
+	--color-accent: #dc2626;
+}
+
+:root {
+	--bg: #09090b;
+	--bg-subtle: #18181b;
+	--fg: #ffffff;
+	--muted: #a1a1aa;
+	--accent: #dc2626;
+}
+
+html {
+	scroll-behavior: smooth;
+	background-color: #09090b;
+	overflow-x: clip;
+}
+
+body {
+	background-color: #09090b;
+	color: #ffffff;
+	font-family:
+		"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		sans-serif;
+	margin: 0;
+	overflow-x: clip;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+	font-family:
+		"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		sans-serif;
+}
+
+section {
+	scroll-margin-top: 5rem;
+}
+
+/* Contenedor fluido profesional full-width (sin columna fantasma) */
+.container-fluid {
+	width: 100%;
+	max-width: 1440px;
+	margin-inline: auto;
+	padding-inline: 1rem;
+}
+@media (min-width: 640px) {
+	.container-fluid {
+		padding-inline: 1.5rem;
+	}
+}
+@media (min-width: 1024px) {
+	.container-fluid {
+		padding-inline: 2.5rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+}

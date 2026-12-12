@@ -1,0 +1,65 @@
+# Registro de Actualizaciones - IMPACTO LAB
+
+## [2026-12-10] - Corrección critical: IntersectionObserver en PulseDisciplines
+
+### ✅ Error Arreglado
+- **Sintoma**: `Uncaught TypeError: useIntersectionObserver is not a function at PulseDisciplines (PulseDisciplines.tsx:31:22)`
+- **Causa**: Importación de `useIntersectionObserver` de React (hook que no existe en la API estándar)
+- **Solución**: Reemplazado por `IntersectionObserver` nativo de JavaScript dentro de `useEffect` con limpieza adecuada
+
+### 📁 Archivos Modificados
+
+#### `src/components/motion/PulseDisciplines.tsx`
+1. **Eliminada importación**: `useIntersectionObserver` de la línea de imports
+2. **Añadido estado**: `const [inViewport, setInViewport] = useState(true);`
+3. **Añadido IntersectionObserver nativo** (líneas 29-49):
+   ```javascript
+   useEffect(() => {
+     const element = sceneRef.current;
+     if (!element) return;
+     const observer = new IntersectionObserver(
+       ([entry]) => {
+         setInViewport(entry.isIntersecting);
+       },
+       { root: null, threshold: 0.5 }
+     );
+     observer.observe(element);
+     return () => {
+       observer.disconnect();
+     };
+   }, []);
+   ```
+4. **Actualizado efecto animación**: `if (!isActive || !sceneRef.current || !inViewport) return;` para pausar cuando sale del viewport
+
+### 🔍 Verificación en Otros Componentes
+
+Revisados y confirmados **SIN errores** los siguientes componentes:
+- `TempoScrollBanner.tsx` - Sin hooks inexistentes
+- `SedesShiftPoster.tsx` - Sin hooks inexistentes
+- `EchoAnimation.tsx` - Sin hooks inexistentes
+
+### 🧪 Build Verification
+
+- **`npx tsc --noEmit --skipLibCheck`**: ✅ Sin errores
+- **`npx vite build`**: ✅ Zero errors, zero warnings (159ms)
+- **Build artifacts**:
+  - `dist/index.html` (3.56 kB)
+  - `dist/assets/hero-CLDdwZDr.png` (13.05 kB)
+  - `dist/assets/hero-UqaAvENY.webp` (15.35 kB)
+  - `dist/assets/tempo-boxeo-CWiSkkzh.jpg` (300.43 kB)
+  - `dist/assets/index-*.css` y `index-*.js` (gzip comprimidos)
+
+### 📋 Estado Final de las 4 Animaciones
+
+| Animación | Componente | Status |
+|-----------|-----------|--------|
+| **TEMPO** | `TempoScrollBanner.tsx` | ✅ Integrado, sin errores |
+| **SHIFT** | `SedesShiftPoster.tsx` | ✅ Integrado, sin errores |
+| **ECHO** | `EchoAnimation.tsx` | ✅ Integrado, sin errores |
+| **PULSE** | `PulseDisciplines.tsx` | ✅ Integrado, error de `useIntersectionObserver` arreglado |
+
+### 🟢 Confirmación Final
+
+El proyecto **IMPACTO LAB** ya no tiene errores en tiempo de ejecución relacionados con hooks de React inexistentes. El build de producción (`npm run build`) completa exitosamente con cero warnings y cero errors. Todas las 4 animaciones (TEMPO, SHIFT, ECHO, PULSE) están integradas y funcionando correctamente.
+
+El único cambio restante sería la reemplazo de marcadores de posición (`5493510000000`, `hola@tudominio.com`, `https://TU-SITIO.netlify.app`) cuando se tengan los datos reales del gimnasio para el despliegue final en Netlify.
